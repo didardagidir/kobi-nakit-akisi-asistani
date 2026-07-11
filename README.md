@@ -34,10 +34,11 @@ finansal görünürlük eksikliği** sorununa doğrudan değiyor.
 | 💳 **Akıllı çalışma sermayesi** | Riske göre boyutlanmış, günlük cirodan geri ödenen avans önerir + Moka için birim ekonomi. |
 | 💬 **Konuşan asistan** | "Nakit neden düştü?", "Valör ne demek?" gibi soruları doğal dille yanıtlar. |
 
-![Nakit tahmini](assets/forecast.png)
+<img width="1916" height="868" alt="Screenshot 2026-07-09 172255" src="https://github.com/user-attachments/assets/f0cff153-5f03-412a-9143-496d27f9638f" />
+
 *Görünen ciro (kesikli) vs gerçekleşen nakit (mavi) vs tahmin + güven aralığı (yeşil).*
 
-> 📷 *Panelin canlı ekran görüntüsünü `assets/panel.png` olarak ekleyip buraya koyabilirsiniz.*
+
 
 ---
 
