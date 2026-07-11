@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Ortam / anahtarlar
+.env
+*.key
+
+# Üretilen çıktılar
+gunluk_seri.csv
+forecast.png
+!assets/forecast.png
+
+# İşletim sistemi / editör
+.DS_Store
+.idea/
+.vscode/
+*.log
